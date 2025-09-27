@@ -1,0 +1,384 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\WSMS\\WSMS\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\chakan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:chakan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\company1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:company1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:dao.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:data.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\mrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:mrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\xiugai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:xiugai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\tianjia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:tianjia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\guanli.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:guanli.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\manager1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:manager1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\jilu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:jilu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\tihuo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:tihuo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\chakan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:chakan.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\company1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:company1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\manager1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:manager1.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\guanli.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:guanli.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\tihuo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:tihuo.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\jilu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:jilu.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\tianjia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:tianjia.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\xiugai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:xiugai.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|D:\\WSMS\\WSMS\\mrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{71D13557-B0FC-4D6A-96EB-70F3E2EE3387}|WSMS.csproj|solutionrelative:mrecord.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "login.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\login.cs",
+              "RelativeDocumentMoniker": "login.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\login.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "login.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T13:20:45.112Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "login.cs",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\login.cs",
+              "RelativeDocumentMoniker": "login.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\login.cs",
+              "RelativeToolTip": "login.cs",
+              "ViewState": "AQIAAEcAAAAAAAAAAAAcwDMAAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-17T10:37:50.79Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Company1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\Company1.cs",
+              "RelativeDocumentMoniker": "Company1.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\Company1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Company1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-18T01:20:30.811Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "Company1.cs",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\Company1.cs",
+              "RelativeDocumentMoniker": "Company1.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\Company1.cs",
+              "RelativeToolTip": "Company1.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAWwB4AAAAcAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T05:41:42.324Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "chakan.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\chakan.cs",
+              "RelativeDocumentMoniker": "chakan.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\chakan.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "chakan.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T04:42:35.04Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "chakan.cs",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\chakan.cs",
+              "RelativeDocumentMoniker": "chakan.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\chakan.cs",
+              "RelativeToolTip": "chakan.cs",
+              "ViewState": "AQIAAB0AAAAAAAAAAAAQwCEAAAANAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T04:44:58.131Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "tihuo.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\tihuo.cs",
+              "RelativeDocumentMoniker": "tihuo.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\tihuo.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "tihuo.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T04:52:35.039Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "tihuo.cs",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\tihuo.cs",
+              "RelativeDocumentMoniker": "tihuo.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\tihuo.cs",
+              "RelativeToolTip": "tihuo.cs",
+              "ViewState": "AQIAAC4AAAAAAAAAAAAUwDQAAAAwAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T05:44:16.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "jilu.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\jilu.cs",
+              "RelativeDocumentMoniker": "jilu.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\jilu.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "jilu.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T04:59:25.803Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "jilu.cs",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\jilu.cs",
+              "RelativeDocumentMoniker": "jilu.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\jilu.cs",
+              "RelativeToolTip": "jilu.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAAwCIAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T05:17:02.26Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Manager1.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\Manager1.cs",
+              "RelativeDocumentMoniker": "Manager1.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\Manager1.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "Manager1.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-18T01:20:59.021Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "Manager1.cs",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\Manager1.cs",
+              "RelativeDocumentMoniker": "Manager1.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\Manager1.cs",
+              "RelativeToolTip": "Manager1.cs",
+              "ViewState": "AQIAAA4AAAAAAAAAAAA3wB4AAAAYAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T01:53:20.882Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "guanli.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\guanli.cs",
+              "RelativeDocumentMoniker": "guanli.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\guanli.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "guanli.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-18T01:43:23.112Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "guanli.cs",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\guanli.cs",
+              "RelativeDocumentMoniker": "guanli.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\guanli.cs",
+              "RelativeToolTip": "guanli.cs",
+              "ViewState": "AQIAAIYAAAAAAAAAAAAcwEMAAAApAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T02:13:13.941Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "tianjia.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\tianjia.cs",
+              "RelativeDocumentMoniker": "tianjia.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\tianjia.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "tianjia.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T02:28:37.201Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "tianjia.cs",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\tianjia.cs",
+              "RelativeDocumentMoniker": "tianjia.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\tianjia.cs",
+              "RelativeToolTip": "tianjia.cs",
+              "ViewState": "AQIAACUAAAAAAAAAAAAhwCAAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T02:32:52.676Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "xiugai.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\xiugai.cs",
+              "RelativeDocumentMoniker": "xiugai.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\xiugai.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "xiugai.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T03:42:55.132Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "xiugai.cs",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\xiugai.cs",
+              "RelativeDocumentMoniker": "xiugai.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\xiugai.cs",
+              "RelativeToolTip": "xiugai.cs",
+              "ViewState": "AQIAABAAAAAAAAAAAAAAwCMAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T03:48:06.392Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "mrecord.cs",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\mrecord.cs",
+              "RelativeDocumentMoniker": "mrecord.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\mrecord.cs",
+              "RelativeToolTip": "mrecord.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAAcwCMAAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T07:27:32.654Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "mrecord.cs [\u8BBE\u8BA1]",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\mrecord.cs",
+              "RelativeDocumentMoniker": "mrecord.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\mrecord.cs [\u8BBE\u8BA1]",
+              "RelativeToolTip": "mrecord.cs [\u8BBE\u8BA1]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-19T07:18:57.966Z",
+              "EditorCaption": " [\u8BBE\u8BA1]"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "data.cs",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\data.cs",
+              "RelativeDocumentMoniker": "data.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\data.cs",
+              "RelativeToolTip": "data.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAAAgAAAAXAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T13:41:51.853Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Dao.cs",
+              "DocumentMoniker": "D:\\WSMS\\WSMS\\Dao.cs",
+              "RelativeDocumentMoniker": "Dao.cs",
+              "ToolTip": "D:\\WSMS\\WSMS\\Dao.cs",
+              "RelativeToolTip": "Dao.cs",
+              "ViewState": "AQIAAAsAAAAAAAAAAADwvyUAAAAeAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-12-16T13:44:50.345Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
